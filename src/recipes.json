@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Smoked salmon burger",
+    "time": 20,
+    "servings": 6,
+    "difficulty": 0,
+    "image": "https://cdn.cleaneatingmag.com/wp-content/uploads/2013/05/smoked-salmon-burger-with-lemon-aioli-1.jpg?crop=4:3&width=1600"
+  },
+  {
+    "title": "Tomatoes With Creamy Feta",
+    "time": 15,
+    "servings": 3,
+    "difficulty": 0,
+    "image": "https://www.cookedandloved.com/wp-content/uploads/2022/11/whipped-feta-dip-roasted-tomatoes-1.jpg"
+  },
+  {
+    "title": "Spicy potato salad",
+    "time": 30,
+    "servings": 2,
+    "difficulty": 1,
+    "image": "https://d1uc6tjdfuj6xp.cloudfront.net/wp-content/uploads/2023/03/17205045/WIDE_HD_1920X1080-BPM-Recipe_German-Potato-Salad-2-1600x1080.jpg"
+  },
+  {
+    "title": "Chicken Biryani",
+    "time": 40,
+    "servings": 4,
+    "difficulty": 2,
+    "image": "https://www.sidechef.com/recipe/6df5d24c-24a1-417a-b317-f83d949447fc.jpg"
+  }
+]
